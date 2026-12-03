@@ -4,20 +4,21 @@
 
 html,
 body {
-    height: 100%;
+    min-height: 100vh;
     width: 100%;
     margin: 0;
     display: flex;
 }
 
 .hero {
-    position: relative;
+    position: sticky;
+    height: 100vh;
+    top: 0;
 }
 
 img {
-    position: relative;
     width: var(--imageWidth);
-    height: 100vh;
+    height: 100%;
 }
 
 .heading {
@@ -46,7 +47,7 @@ fieldset div {
 
 main {
     padding: 1rem 3rem;
-    padding-top: 5rem;
+    padding-top: 3rem;
 }
 
 span {
@@ -55,6 +56,46 @@ span {
 }
 
 fieldset {
-    border: 0.001rem solid rgba(128, 128, 128, 0.388);
-    box-shadow: 0.3rem 0.3rem rgba(0, 0, 0, 0.436);
+    padding: 3rem;
+    border: 0.001rem solid rgba(126, 126, 126, 0.388);
+    box-shadow: 0.3rem 0.3rem rgba(0, 166, 255, 0.253);
+    font-family: system-ui;
+}
+
+fieldset input:focus {
+    outline: none;
+    border-radius: 0.2rem;
+    border: 0.15rem solid rgb(0, 157, 255);
+}
+
+fieldset input:user-invalid {
+    outline: none;
+    border-radius: 0.2rem;
+    border: 0.15rem solid red;
+}
+
+.parent {
+    display: flex;
+    gap: 5rem;
+}
+
+div:not(.parent) {
+    display: flex;
+    gap: 0.1;
+}
+
+div:not(.parent) label {
+    width: 4rem;
+}
+
+h1 {
+    font-family: roboto;
+}
+
+legend {
+    font-size: large;
+    font-family: roboto;
+    font-weight: 520;
+    float: left;
+    margin-top: -0.7rem;
 }
