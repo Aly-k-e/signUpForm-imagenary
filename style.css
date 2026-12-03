@@ -1,0 +1,60 @@
+:root {
+    --imageWidth: 35vw;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    display: flex;
+}
+
+.hero {
+    position: relative;
+}
+
+img {
+    position: relative;
+    width: var(--imageWidth);
+    height: 100vh;
+}
+
+.heading {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    align-items: center;
+    position: absolute;
+    top: 35%;
+    background-color: rgba(0, 0, 0, 0.304);
+    color: aliceblue;
+    width: var(--imageWidth)
+}
+
+svg {
+    width: 2rem;
+    height: auto;
+    background-color: aliceblue;
+}
+
+
+fieldset div {
+    display: flex;
+    gap: 0.5rem;
+}
+
+main {
+    padding: 1rem 3rem;
+    padding-top: 5rem;
+}
+
+span {
+    display: flex;
+    align-items: center;
+}
+
+fieldset {
+    border: 0.001rem solid rgba(128, 128, 128, 0.388);
+    box-shadow: 0.3rem 0.3rem rgba(0, 0, 0, 0.436);
+}
