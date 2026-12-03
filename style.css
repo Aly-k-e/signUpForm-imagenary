@@ -99,3 +99,29 @@ legend {
     float: left;
     margin-top: -0.7rem;
 }
+
+h2 {
+    font-family: sans-serif;
+}
+
+button {
+    border: 0.1rem solid black;
+    width: 8rem;
+    height: 2rem;
+    border-radius: 0.3rem;
+    background-color: rgb(103, 189, 255);
+    font-family: system-ui;
+    font-size: medium;
+    color: white;
+    font-weight: 600;
+}
+
+button:hover {
+    transform: scale(1.02);
+    cursor: pointer;
+}
+
+.login {
+    text-decoration: none;
+    color: rgb(0, 102, 255);
+}
